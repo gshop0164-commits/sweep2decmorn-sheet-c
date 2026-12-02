@@ -1,0 +1,3 @@
+[![m](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
+[![r](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/gshop0164-commits/sweep2decmorn-sheet-c/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
+[![w](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/gshop0164-commits/sweep2decmorn-sheet-c/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
