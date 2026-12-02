@@ -1,5 +1,5 @@
 import{mkdirSync,readdirSync,readFileSync,writeFileSync}from'node:fs';
-const I=process.env.MAKEFUN_INPUT_DIR??'/input',O=process.env.MAKEFUN_OUTPUT_DIR??'/output',V={e:'#VALUE!'},D={e:'#DIV/0!'},R={e:'#REF!'},Y={e:'#NAME?'},K={e:'#N/A'},U={e:'#NUM!'},J={e:'#CIRC!'},E=v=>v&&typeof v.e=='string',fin=x=>Number.isFinite(x)?x:U,TOK=/\s*(?:(\d+(?:\.\d+)?)|("(?:[^"]|"")*")|(\$?[A-Z]\$?[1-9]\d{0,2}(?::\$?[A-Z]\$?[1-9]\d{0,2})?)(?![\w.(])|([A-Za-z_][\w.]*)|(<>|<=|>=|[-+*/^&=<>%(),]))/y;
+const I=process.env.MAKEFUN_INPUT_DIR??'/input',O=process.env.MAKEFUN_OUTPUT_DIR??'/output',V={e:'#VALUE!'},D={e:'#DIV/0!'},R={e:'#REF!'},Y={e:'#NAME?'},K={e:'#N/A'},U={e:'#NUM!'},J={e:'#CIRC!'},E=v=>v&&typeof v.e=='string',fin=x=>Number.isFinite(x)?x:U,TOK=/\s*(?:(\d+(?:\.\d+)?|\.\d+)|("(?:[^"]|"")*")|(\$?[A-Z]\$?[1-9]\d{0,2}(?::\$?[A-Z]\$?[1-9]\d{0,2})?)(?![\w.(])|([A-Za-z_][\w.]*)|(<>|<=|>=|[-+*/^&=<>%(),]))/y;
 let m,RG;
 function parse(s){let t=[],i=0;TOK.lastIndex=0;
 while(TOK.lastIndex<s.length&&(m=TOK.exec(s)))t.push(m);
